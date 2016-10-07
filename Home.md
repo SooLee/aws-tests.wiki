@@ -18,7 +18,6 @@ commands, codes, useful links, etc.
 [[Test8]] : Using an IAM role to grant S3 access to EC2 instances without sharing user credentials.  
 [[Test9]] : Using a Java code to create an S3 bucket and upload a file.  
 [[Test10]] : Creating an SQS (queue), sending, receiving and parsing messages, creating an autoscaling group that can take a message from the queue and run EMSAR with different output  
-cost allocation report by tagging resources: http://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/configurecostallocreport.html  
 [[Test11]] : Creating a container instance in a ECS (EC2 Container Service) cluster, registering an emsar docker image as a task and run the docker on a container instance.   
 [[Test12]] : Launching a self-terminating EC2 instance using command-line, that copies data from S3, runs a CWL workflow and puts output back to S3.  
 [[Test13]] : Creating a simple pipeline-running framework directly on aws, which includes parsing a JSON file that describes a task, downloading data, cwl and other necessary scripts from S3, running the CWL pipeline, creating a postrun JSON that includes the status and passing it to S3, and then self-terminating.  
